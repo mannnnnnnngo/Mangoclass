@@ -1,10 +1,10 @@
 {
-  "version": "4.20.2",
-  "build": 42002,
-  "publishedAt": "2026-11-20",
+  "version": "5.0.0",
+  "build": 50000,
+  "publishedAt": "2026-12-14",
   "minimumSystemVersion": "14.0",
-  "notes": "Rubrics show properly on High Honors (read from the rubric panel, not the grade card). Mails with files: the real message text and every file. Every message of a conversation. Classroom file names and post dates fixed.",
-  "downloadURL": "https://github.com/mannnnnnnngo/Mangoclass/releases/download/v4.20.2/mangoclass-4.20.2.dmg",
-  "sha256": "7c3dc425bc61fa45bea520b2502827c83325f3c46311022eaa5b9ca64a00dbbc",
-  "releasePage": "https://github.com/mannnnnnnngo/Mangoclass/releases/tag/v4.20.2"
+  "notes": "Mangoclass 5.0: Google is connected straight to High Honors now (one Google sign-in on the website), so Mangoclass no longer signs in to Google or reads Google pages in hidden windows. Linking High Honors is optional: Mangoclass is still your class countdown, A/B days and timetable sync. The Google sign-in older versions saved is deleted the first time 5.0 opens.",
+  "downloadURL": "https://github.com/mannnnnnnngo/Mangoclass/releases/download/v5.0.0/mangoclass-5.0.0.dmg",
+  "sha256": "c47a5af3b4348cc34513641c2c7e0d1c3f1a2478614457b2b0d8b7569fa7063b",
+  "releasePage": "https://github.com/mannnnnnnngo/Mangoclass/releases/tag/v5.0.0"
 }
