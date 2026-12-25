@@ -1,10 +1,10 @@
 {
-  "version": "5.0.0",
-  "build": 50000,
-  "publishedAt": "2026-12-14",
+  "version": "5.0.1",
+  "build": 50001,
+  "publishedAt": "2026-12-25",
   "minimumSystemVersion": "14.0",
-  "notes": "Mangoclass 5.0: Google is connected straight to High Honors now (one Google sign-in on the website), so Mangoclass no longer signs in to Google or reads Google pages in hidden windows. Linking High Honors is optional: Mangoclass is still your class countdown, A/B days and timetable sync. The Google sign-in older versions saved is deleted the first time 5.0 opens.",
-  "downloadURL": "https://github.com/mannnnnnnngo/Mangoclass/releases/download/v5.0.0/mangoclass-5.0.0.dmg",
-  "sha256": "c47a5af3b4348cc34513641c2c7e0d1c3f1a2478614457b2b0d8b7569fa7063b",
-  "releasePage": "https://github.com/mannnnnnnngo/Mangoclass/releases/tag/v5.0.0"
+  "notes": "High Honors has a Mango apps tab now: Mangoclass on your Mac tells it which Mango apps you have (names and versions only), and opens them from there.",
+  "downloadURL": "https://github.com/mannnnnnnngo/Mangoclass/releases/download/v5.0.1/mangoclass-5.0.1.dmg",
+  "sha256": "f9ea2ac34de6073329d843dc3558f0dec40b8ced3b920f3c74fd6c3b10dc965a",
+  "releasePage": "https://github.com/mannnnnnnngo/Mangoclass/releases/tag/v5.0.1"
 }
